@@ -1,0 +1,53 @@
+location-name: Kettering Health Main Campus (Kettering)
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1043233984_kettering-medical-center-_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Kettering Health Miamisburg (Sycamore)
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1316966518_kettering-medical-center-_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Kettering Health Behavioral Medicine Center
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1316966518_kettering-medical-center-_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Kettering Health Dayton (Grandview)
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310564121_1053339507_dayton-osteopathic-hospital_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Kettering Health Washington Township (Southview)
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310564121_1053339507_dayton-osteopathic-hospital_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Soin Medical Center
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/270712680_1760764849_beavercreek-medical-center_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Kettering Health Greene Memorial
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310809436_1255317848_greene-memorial-hospital-inc_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Kettering Health Hamilton (Fort Hamilton)
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310536662_1104867167_fort-hamilton-hospital_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org
+
+location-name: Kettering Health Troy
+source-page-url: https://ketteringhealth.org/billing-insurance/patient-pricing/
+mrf-url: https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1023587045_kettering-medical-center_standardcharges.json
+contact-name: Kettering Health Corporate Integrity Office
+contact-email: corporateintegrity@ketteringhealth.org

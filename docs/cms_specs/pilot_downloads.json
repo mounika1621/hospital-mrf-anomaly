@@ -1,0 +1,73 @@
+[
+  {
+    "hospital_anon_id": "Hospital B",
+    "ccn": "360085",
+    "filename": "360085_osu_wexner_standardcharges.csv.zip",
+    "url": "https://wexnermedical.osu.edu/Files/31-1340739_OHIO-STATE-UNIVERSITY-HOSPITALS_standardcharges.csv.zip",
+    "size_bytes": 22031538,
+    "size_mb": 21.01,
+    "sha256": "369f5f900c5341135121184fa7adb2091dd96f3ea490d66827b27e90b9b2b550",
+    "download_date": "2026-12-23",
+    "zip_members": [
+      "31-1340739_OHIO-STATE-UNIVERSITY-HOSPITALS_standardcharges.csv"
+    ],
+    "meta_row_1": "\"hospital_name\",\"last_updated_on\",\"version\",\"location_name\",\"hospital_address\",\"license_number | OH\",\"type_2_npi\",\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information ",
+    "meta_row_2": "\"Ohio State University Hospitals\",\"7/1/2026\",\"3.0.0\",\"Ohio State University Hospital|East Hospital|Ohio State University Hospitals|OSU Hospitals and OSU Brain and Spine|Richard M Ross Heart Hospital|Ohio State University Harding Hospital|Ohio State University Dodd Rehabilitation\",\"410W 10th Ave, Col",
+    "col_row_3_count": 26,
+    "col_row_3_sample": "description,code|1,code|1|type,code|2,code|2|type,code|3,code|3|type,modifiers,setting,drug_unit_of_measurement,drug_type_of_measurement,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|negotiated_algorithm,median_amount,10th_percentile,90th_percentile,count,standard_charge|methodology,standard_charge|min,standard_charge|max,additional_generic_notes",
+    "detected_layout": "csv_tall"
+  },
+  {
+    "hospital_anon_id": "Hospital O",
+    "ccn": "390256",
+    "filename": "390256_penn_state_hershey_standardcharges.csv",
+    "url": "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/251854772_the-milton-s.-hershey-medical-center_standardcharges.csv",
+    "size_bytes": 123472386,
+    "size_mb": 117.75,
+    "sha256": "973de488548565227fec5e34bcb9bd808f5b03255e5592cd4e5321797bc22f85",
+    "download_date": "2026-12-23",
+    "meta_row_1": "hospital_name,last_updated_on,version,location_name,hospital_address,license_number|PA,type_2_npi,\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true,",
+    "meta_row_2": "Penn State Health Milton S. Hershey Medical Center,3/27/2026,3.0.0,Penn State Health Milton S. Hershey Medical Center,\"500 University Drive, Hershey, PA, 17033\",390256,1568435477,TRUE,Mark Goga,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+    "col_row_3_count": 371,
+    "col_row_3_first_25": [
+      "description",
+      "code|1",
+      "code|1|type",
+      "code|2",
+      "code|2|type",
+      "code|3",
+      "code|3|type",
+      "code|4",
+      "code|4|type",
+      "code|5",
+      "code|5|type",
+      "modifiers",
+      "setting",
+      "drug_unit_of_measurement",
+      "drug_type_of_measurement",
+      "standard_charge|gross",
+      "standard_charge|discounted_cash",
+      "standard_charge|[Aetna Better Health]|[CHIP]|negotiated_dollar",
+      "standard_charge|[Aetna Better Health]|[CHIP]|negotiated_percentage",
+      "standard_charge|[Aetna Better Health]|[CHIP]|negotiated_algorithm",
+      "median_amount|[Aetna Better Health]|[CHIP]",
+      "10th_percentile|[Aetna Better Health]|[CHIP]",
+      "90th_percentile|[Aetna Better Health]|[CHIP]",
+      "count|[Aetna Better Health]|[CHIP]",
+      "standard_charge|[Aetna Better Health]|[CHIP]|methodology"
+    ],
+    "detected_layout": "csv_wide"
+  },
+  {
+    "hospital_anon_id": "Hospital H",
+    "ccn": "360079",
+    "filename": "360079_kettering_main_standardcharges.json",
+    "url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1043233984_kettering-medical-center-_standardcharges.json",
+    "size_bytes": 62887300,
+    "size_mb": 59.97,
+    "sha256": "7a0e8197ef073eb7e385f068f5665f090744872de41d751757ec57ec0a9ed357",
+    "download_date": "2026-12-23",
+    "json_head": "{\"hospital_name\":\"Kettering Medical Center \",\"last_updated_on\":\"2026-04-01\",\"version\":\"3.0.0\",\"location_name\":[\"Kettering Health Main Campus\",\"Kettering Health Middletown Emergency Department\"],\"hospital_address\":[\"3535 Southern Boulevard, Kettering, OH 45429\",\"6147 State Route 122 STE 100, Middletown, OH 45005\"],\"license_information\":{\"license_number\":\"1017\",\"state\":\"OH\"},\"type_2_npi\":[\"1043233984\"],\"attestation\":{\"attestation\":\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date in the file. This hospital has included all payer-specific negotiated charges in dollars that can be expressed as a dollar amount. For payer-specific negotiated charges that cannot be expressed as a dollar amount in the machin",
+    "detected_layout": "json"
+  }
+]

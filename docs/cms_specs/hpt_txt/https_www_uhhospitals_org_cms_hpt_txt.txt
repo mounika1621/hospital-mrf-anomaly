@@ -1,0 +1,83 @@
+location-name: University Hospitals Ahuja Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/AhujaMedicalCenter/7890
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7890/264827222-1609189604_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Beachwood Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/BeachwoodMedicalCenter/11434
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11434/371848577-1841789427_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Cleveland Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/ClevelandMedicalCenter/7901
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7901/341567805-1043397292_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Conneaut Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/ConneautMedicalCenter/7900
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7900/340714550-1902996119_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Elyria Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/ElyriaMedicalCenter/7903
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7903/340714612-1841299039_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Regional Hospitals - Geauga Medical Center	
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/GeaugaMedicalCenter/7902
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7902/341924226-1669562864_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Geneva Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/GenevaMedicalCenter/7899
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7899/340714461-1225128432_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Lake West Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/LakeWestMedicalCenter/11435
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11435/341425870-1972689172_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Tripoint Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/LakeWestMedicalCenter/11435
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/11435/341425870-1972689172_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Parma Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/ParmaMedicalCenter/7897
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7897/340827442-1164481677_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Portage Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/PortageMedicalCenter/7891
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7891/461382538-1043641897_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: UH Rainbow Babies & Children's Hospital
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/RainbowBabiesAndChildrensHospital/12952
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/12952/341567805-1518042175_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals Samaritan Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/SamaritanMedicalCenter/7892
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7892/340714535-1902882939_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org
+
+location-name: University Hospitals St. John Medical Center
+source-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/StJohnMedicalCenter/7893
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7893/341260978-1841264868_university-hospitals-health-system_standardcharges.csv
+contact-name: Brent Carson
+contact-email: brent.carson@uhhospitals.org

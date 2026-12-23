@@ -1,0 +1,67 @@
+[
+  {
+    "label": "Penn State Hershey",
+    "url": "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/251854772_the-milton-s.-hershey-medical-center_standardcharges.csv",
+    "head_status": 200,
+    "size_mb": 117.75,
+    "meta_line_preview": "Penn State Health Milton S. Hershey Medical Center,3/27/2026,3.0.0,Penn State Health Milton S. Hershey Medical Center,\"500 University Drive, Hershey, PA, 17033\",390256,1568435477,TRUE,Mark Goga,,,,,,,",
+    "header_col_count_est": 315,
+    "header_preview": "description,code|1,code|1|type,code|2,code|2|type,code|3,code|3|type,code|4,code|4|type,code|5,code|5|type,modifiers,setting,drug_unit_of_measurement,drug_type_of_measurement,standard_charge|gross,standard_charge|discounted_cash,standard_charge|[Aetna Better Health]|[CHIP]|negotiated_dollar,standard_charge|[Aetna Better Health]|[CHIP]|negotiated_percentage,standard_charge|[Aetna Better Health]|[CH",
+    "looks_wide": true
+  },
+  {
+    "label": "Adena Regional",
+    "url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10272/314379443_adena-health-system_standardcharges.csv",
+    "head_status": 200,
+    "size_mb": 1405.02,
+    "meta_line_preview": "Adena Health System,2026-08-19,3.0.0,Adena Regional Medical Center,\"272 Hospital Road, Chillicothe, OH 45601\",1029LH,1902839673,TRUE,\"Jeff Craft, Associate CFO\",,",
+    "header_col_count_est": 30,
+    "header_preview": "description,code|1,code|1|type,code|2,code|2|type,code|3,code|3|type,code|4,code|4|type,modifiers,setting,drug_unit_of_measurement,drug_type_of_measurement,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|negotiated_algorithm,median_amount,10th_percentile,90th_percentile,count,standard",
+    "looks_wide": false
+  },
+  {
+    "label": "UH Cleveland",
+    "url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7901/341567805-1043397292_university-hospitals-health-system_standardcharges.csv",
+    "head_status": 200,
+    "size_mb": 3575.98,
+    "meta_line_preview": "University Hospitals Health System,2026-07-14,3.0.0,University Hospitals Cleveland Medical Center|University Hospitals Cleveland Medical Center|University Hospitals Cleveland Medical Center|University",
+    "header_col_count_est": 30,
+    "header_preview": "description,code|1,code|1|type,code|2,code|2|type,code|3,code|3|type,code|4,code|4|type,modifiers,setting,drug_unit_of_measurement,drug_type_of_measurement,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|negotiated_algorithm,median_amount,10th_percentile,90th_percentile,count,standard",
+    "looks_wide": false
+  },
+  {
+    "label": "HUP",
+    "url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+    "error": "HTTPSConnectionPool(host='tupa-q-001.sitecorecontenthub.cloud', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+    "label": "AHN Allegheny General",
+    "url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1285667493_west-penn-allegheny-health-system-inc_standardcharges.csv",
+    "head_status": 200,
+    "size_mb": 344.5,
+    "meta_line_preview": "WEST PENN ALLEGHENY HEALTH SYSTEM INC,2026-10-28,3.0.0,ALLEGHENY GENERAL HOSPITAL,\"320 EAST NORTH AVENUE, PITTSBURGH, PA 15212\",530101,1285667493,TRUE,KELLY HERRERA,,,,,,,,,,,,,,,,,",
+    "header_col_count_est": 26,
+    "header_preview": "description,code|1,code|1|type,code|2,code|2|type,code|3,code|3|type,modifiers,setting,drug_unit_of_measurement,drug_type_of_measurement,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|negotiated_algorithm,median_amount,10th_percentile,90th_percentile,count,standard_charge|methodology",
+    "looks_wide": false
+  },
+  {
+    "label": "Jefferson TJUH",
+    "url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/232829095_thomas-jefferson-university-hospital_standardcharges.csv",
+    "head_status": 200,
+    "size_mb": 266.45,
+    "meta_line_preview": "\"Thomas Jefferson University Hospital, Inc.\",12/3/2026,3.0.0,Thomas Jefferson University Hospital,\"111 South 11th Street , Philadelphia, PA 19107\",1215916002|1124038799,200801,Aaron Chang,TRUE,,,,,,,,",
+    "header_col_count_est": 25,
+    "header_preview": "Description,Code|1,Code|1|Type,Code|2,Code|2|Type,Modifiers,Setting,Drug_Unit_Of_Measurement,Drug_Type_Of_Measurement,Standard_Charge|Gross,Standard_Charge|Discounted_Cash,Payer_Name,Plan_Name,Standard_Charge|Negotiated_Dollar,Standard_Charge|Negotiated_Percentage,Standard_Charge|Negotiated_Algorithm,Count,Median_Amount,10th_Percentile,90th_Percentile,Standard_Charge|Methodology,Standard_Charge|Mi",
+    "looks_wide": false
+  },
+  {
+    "label": "WellSpan Gettysburg",
+    "url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231352220_gettysburg-hospital_standardcharges.csv",
+    "head_status": 404,
+    "size_mb": null,
+    "meta_line_preview": "Gettysburg Hospital,1/1/2026,3.0.0,Gettysburg Hospital,\"147 Gettys Street, Gettysburg, PA 17325\",01300100,1265466957,TRUE,Laura Buczkowski,,,,,,,,,,,,,,,,,",
+    "header_col_count_est": 26,
+    "header_preview": "description,code|1,code|1|type,code|2,code|2|type,code|3,code|3|type,modifiers,setting,drug_unit_of_measurement,drug_type_of_measurement,standard_charge|gross,standard_charge|discounted_cash,payer_name,plan_name,standard_charge|negotiated_dollar,standard_charge|negotiated_percentage,standard_charge|negotiated_algorithm,median_amount,10th_percentile,90th_percentile,count,standard_charge|methodology",
+    "looks_wide": false
+  }
+]

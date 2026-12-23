@@ -1,0 +1,92 @@
+{
+  "ipps_fy2026": {
+    "status": "ok",
+    "links": [
+      [
+        "Wage Index",
+        "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/wage-index"
+      ],
+      [
+        "Historical Impact Files for FY 1994 through Present",
+        "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/historical-impact-files-fy-1994-through-present"
+      ],
+      [
+        "Wage Index Files",
+        "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/wage-index-files"
+      ],
+      [
+        "FY 2026 Impact File (ZIP)",
+        "https://www.cms.gov/files/zip/fy2026-ipps-fr-impact-file.zip"
+      ],
+      [
+        "FY 2026 Final Rule Wage Index Public Use Files (ZIP)",
+        "https://www.cms.gov/files/zip/fy2026-ipps-fr-wage-index-puf.zip"
+      ],
+      [
+        "Traditional Wage Index Impact Information (ZIP)",
+        "https://www.cms.gov/files/zip/fy2026-ipps-fr-traditional-wi-impact.zip"
+      ],
+      [
+        "Table 1A-1E (ZIP)",
+        "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-1a-1e.zip"
+      ],
+      [
+        "FY 2026 Tables 2, 3 and 4A and 4B (Wage Index Tables)(Final Rule) (ZIP)",
+        "https://www.cms.gov/files/zip/fy2026-ipps-fr-tables-2-3-4a-4b.zip"
+      ],
+      [
+        "Table 5 (ZIP)",
+        "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-5.zip"
+      ]
+    ]
+  },
+  "ipps_fy2025": {
+    "status": "ok",
+    "links": [
+      [
+        "Wage Index",
+        "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/wage-index"
+      ],
+      [
+        "Historical Impact Files for FY 1994 through Present",
+        "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/historical-impact-files-fy-1994-through-present"
+      ],
+      [
+        "Wage Index Files",
+        "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/wage-index-files"
+      ],
+      [
+        "FY 2025 Final Rule, Correction Notice and Interim Final Action with Comment Period Impact File (ZIP)",
+        "https://www.cms.gov/files/zip/fy-2025-ipps-fr-impact-file.zip"
+      ],
+      [
+        "FY 2025 Wage Index Public Use Files (ZIP)",
+        "https://www.cms.gov/files/zip/fy-2025-ipps-final-wage-index-public-use-files.zip"
+      ],
+      [
+        "Table 1A-1E (Final Rule, Correction Notice and Interim Final Action with Comment Period) (ZIP)",
+        "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-1a-1e.zip"
+      ],
+      [
+        "FY 2025 Tables 2, 3 and 4A and 4B (Wage Index Tables) (Final Rule, Correction Notice and Interim Final Action with Comment Period) (ZIP)",
+        "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-tables-2-3-and-4a-and-4b.zip"
+      ],
+      [
+        "Table 5 (Final Rule and Correction Notice) (ZIP)",
+        "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-5.zip"
+      ]
+    ]
+  },
+  "hcris_fy": {
+    "status": "error",
+    "error": "404 Client Error: Not Found for url: https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/cost-reports-by-fiscal-year"
+  },
+  "hospital_general_info": {
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u"
+  },
+  "medicare_inpatient_provider": {
+    "status": "error",
+    "error": "403 Client Error: Forbidden for url: https://data.cms.gov/data.json"
+  }
+}

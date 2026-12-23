@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "links": [
+    [
+      "HOSPITAL-2010-REPORTS.ZIP (Supplemental reports and counts)",
+      "https://downloads.cms.gov/files/hcris/hosp10-reports.zip"
+    ],
+    [
+      "HOSPITAL-2010-SAS.ZIP (SAS datasets and documentation)",
+      "https://downloads.cms.gov/files/hcris/hosp10-sas.zip"
+    ],
+    [
+      "HOSPITAL2010-DOCUMENTATION (ZIP)",
+      "https://www.cms.gov/files/zip/hospital2010-documentation.zip"
+    ]
+  ]
+}

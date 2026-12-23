@@ -1,0 +1,1016 @@
+[
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Main Campus (Kettering)",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1043233984_kettering-medical-center-_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Miamisburg (Sycamore)",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1316966518_kettering-medical-center-_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Behavioral Medicine Center",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1316966518_kettering-medical-center-_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Dayton (Grandview)",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310564121_1053339507_dayton-osteopathic-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Washington Township (Southview)",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310564121_1053339507_dayton-osteopathic-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Soin Medical Center",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/270712680_1760764849_beavercreek-medical-center_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Greene Memorial",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310809436_1255317848_greene-memorial-hospital-inc_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Hamilton (Fort Hamilton)",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310536662_1104867167_fort-hamilton-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_ketteringhealth_org_cms_hpt_txt.txt",
+    "location_name": "Kettering Health Troy",
+    "source_page_url": "https://ketteringhealth.org/billing-insurance/patient-pricing/",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1023587045_kettering-medical-center_standardcharges.json"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/clevelandclinic"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/akron-general"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/avon"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/weston"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/childrens"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/euclid"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/fairview"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/hillcrest-mentor"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/indianriver"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/akron-lodi"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/lutheran"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/martin-north-south-tradition"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/martin-north-south-tradition"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/martin-north-south-tradition"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/marymount"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/medina"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/mercy"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/southpointe"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/union"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/hospital-standard-charge-files/471069448_cleveland-clinic-rehabilitation-hospital-avon_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/hospital-standard-charge-files/471069448_cleveland-clinic-rehabilitation-hospital-beachwood_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/hospital-standard-charge-files/471069448_cleveland-clinic-rehabilitation-hospital-edwin-shaw_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_my_clevelandclinic_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/hospital-standard-charge-files/471069448_cleveland-clinic-rehabilitation-hospital-fairhill_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_wexnermedical_osu_edu_cms_hpt_txt.txt",
+    "location_name": "Ohio State University Hospitals",
+    "source_page_url": "https://wexnermedical.osu.edu/patient-and-visitor-guide/patient-pricing-lists",
+    "mrf_url": "https://wexnermedical.osu.edu/Files/31-1340739_OHIO-STATE-UNIVERSITY-HOSPITALS_standardcharges.csv.zip"
+  },
+  {
+    "source_txt": "https_wexnermedical_osu_edu_cms_hpt_txt.txt",
+    "location_name": "James Cancer Hospital",
+    "source_page_url": "https://wexnermedical.osu.edu/patient-and-visitor-guide/patient-pricing-lists",
+    "mrf_url": "https://wexnermedical.osu.edu/files/31-1322863_JAMES-CANCER-HOSPITAL_standardcharges.csv.zip"
+  },
+  {
+    "source_txt": "https_www_adena_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10272/314379443_adena-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_adena_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10269/852985806_adena-fayette-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_adena_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10271/311072406_pike-health-services-inc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_adena_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10270/310993422_greenfield-area-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "ALLEGHENY GENERAL HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1285667493_west-penn-allegheny-health-system-inc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "ALLEGHENY VALLEY HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251875178_alle-kiski-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "CANONSBURG HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251737079_canonsburg-general-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "FORBES HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1679592380_west-penn-allegheny-health-system-inc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "GROVE CITY HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251340370_grove-city-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "JEFFERSON HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251260215_jefferson-regional-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "SAINT VINCENT HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250965547_saint-vincent-health-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "WEST PENN HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1194744805_west-penn-allegheny-health-system-inc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "WESTFIELD MEMORIAL HOSPITAL INC",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/160743222_westfield-memorial-hospital-inc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ahn_org_cms_hpt_txt.txt",
+    "location_name": "AHN WEXFORD HOSPITAL",
+    "source_page_url": "https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1588269898_west-penn-allegheny-health-system-inc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Abington Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231352152%20_jefferson-abington-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Bucks Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/230596940_jefferson-bucks-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Cherry Hill Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/221773439_jefferson-cherry-hill-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Einstein Philadelphia Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231396794_jefferson-einstein-philadelphia-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Einstein Montgomery Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/204193243_jefferson-einstein-montgomery-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Frankford Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/230596940_jefferson-frankford-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Lansdale Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/263359979_jefferson-lansdale-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Methodist Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/232829095_jefferson-methodist-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Stratford Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/221773439_jefferson-stratford-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Torresdale Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/230596940_jefferson-torresdale-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Washington Township Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/221773439_jefferson-washington-township-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Moss-Magee Rehabilitation Hospital \u2013 Center City",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231476328_jefferson-moss-magee-rehabilitation-hospital-center-city_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Jefferson Moss-Magee Rehabilitation Hospital \u2013 Elkins Park",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231396794_jefferson-moss-magee-rehabilitation-hospital-elkins-park_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_jeffersonhealth_org_cms_hpt_txt.txt",
+    "location_name": "Thomas Jefferson University Hospital",
+    "source_page_url": "https://www.jeffersonhealth.org/pay-my-bill/charge-description",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/232829095_thomas-jefferson-university-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Berger Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/384105653_berger-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Doctors Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_doctors-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Dublin Methodist Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_dublin-methodist-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Grady Memorial Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314379436_grady-memorial-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Grant Medical Center",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_grant-medical-center_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Grove City Methodist Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_grove-city-methodist_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Hardin Memorial Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314440479_hardin-memorial-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Mansfield Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/310714456_ohiohealth-mansfield-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Marion General Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/311070887_marion-general-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Morrow County Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/316402699_morrow-county-hospital-_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "O'Bleness Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314446959_ohiohealth-o-_bleness-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Pickerington Methodist Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_pickerington-methodist-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Riverside Methodist Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_riverside-methodist-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Shelby Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/340714456_ohiohealth-shelby-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Southeastern Medical Center",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314391798_southeastern-ohio-regional-medical-center_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_ohiohealth_com_cms_hpt_txt.txt",
+    "location_name": "Van Wert Hospital",
+    "source_page_url": "https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/344429514_van-wert-county-hospital_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/232810852_presbyterian-medical-center-of-the-university-of-pennsylvania-health-system-d_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/311538725_pennsylvania-hospital-of-the-university-of-pennsylvania-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/311538725_pennsylvania-hospital-of-the-university-of-pennsylvania-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/230469150_the-chester-county-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231365353_lancaster-general-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231365353_lancaster-general-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/210635009_penn-medicine-princeton-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/210635009_penn-medicine-princeton-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/210635009_penn-medicine-princeton-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennmedicine_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352174_doylestown-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennstatehealth_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/851608328_penn-state-health-hampden-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennstatehealth_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/251854772_the-milton-s.-hershey-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennstatehealth_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/231512747_penn-state-health-holy-spirit-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennstatehealth_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/851620990_penn-state-health-lancaster-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennstatehealth_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/231352211_st.-joseph-regional-health-network-dba-st.-joseph-medical-center_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_pennstatehealth_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://ppimhs.org/wp-content/uploads/2026/03/261699000_pennsylvania-psychiatric-institute_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uchealth_com_cms_hpt_txt.txt",
+    "location_name": "University of Cincinnati Medical Center, LLC",
+    "source_page_url": "https://www.uchealth.com/financial/price-transparency/#",
+    "mrf_url": "https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json"
+  },
+  {
+    "source_txt": "https_www_uchealth_com_cms_hpt_txt.txt",
+    "location_name": "University of Cincinnati Medical Center - Psych",
+    "source_page_url": "https://www.uchealth.com/financial/price-transparency/#",
+    "mrf_url": "https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json"
+  },
+  {
+    "source_txt": "https_www_uchealth_com_cms_hpt_txt.txt",
+    "location_name": "West Chester Hospital",
+    "source_page_url": "https://www.uchealth.com/financial/price-transparency/#",
+    "mrf_url": "https://www.uchealth.com/content/dam/uchealth/json-files/311588499_West-Chester-Hospital_StandardCharges.json"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7890/264827222-1609189604_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/11434/371848577-1841789427_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7901/341567805-1043397292_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7900/340714550-1902996119_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7903/340714612-1841299039_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7902/341924226-1669562864_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7899/340714461-1225128432_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/11435/341425870-1972689172_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/11435/341425870-1972689172_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7897/340827442-1164481677_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7891/461382538-1043641897_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/12952/341567805-1518042175_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7892/340714535-1902882939_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_uhhospitals_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7893/341260978-1841264868_university-hospitals-health-system_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/231352155_upmc-altoona_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/231396795_upmc-bedford_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/820880337_upmc-carlisle_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/160743226_upmc-chautauqua_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250402510_upmc-childrens_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/240802108_upmc-cole_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/251778644_upmc-pinnacle-hospitals_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/274814831_upmc-east_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965387_upmc-hamot_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/231360851_upmc-hanover_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/251778644_upmc-pinnacle-hospitals_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250523970_upmc-horizon_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250523970_upmc-horizon_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965406_upmc-jameson_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/250998168_upmc-kane_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/820844453_upmc-lititz_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965420_upmc-magee_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965423_upmc-mckeesport_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/820912090_upmc-memorial_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965429_upmc-mercy_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/240806023_upmc-muncy_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250489010_upmc-northwest_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965451_upmc-passavant_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965451_upmc-passavant_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965480_upmc-presbyterian-shadyside_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965480_upmc-presbyterian-shadyside_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965480_upmc-presbyterian-shadyside_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/250965570_upmc-somerset_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/232875070_upmc-st-margaret_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/232176963_upmc-wellsboro_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/251778644_upmc-pinnacle-hospitals_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/western-maryland/patients-visitors/520591531_upmcwesternmaryland_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965480_upmc-western-psychiatric_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/240795508_upmc-williamsport_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/240795508_upmc-williamsport_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/240795508_upmc-williamsport_standardcharges.csv?"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://whs.org/wp-content/uploads/2026/03/250965600_upmc-washington_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://whs.org/wp-content/uploads/2026/03/437884840_upmc-greene_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://trinityhealth.com/341842025-1285715144_trinity-hospital-holding-company_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://www.trinitytwincity.org/upload/275401105-1629050240_twin-city-hospital-corporation_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://trinityhealth.com/341842025-1285715144_trinity-hospital-holding-company_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_upmc_com_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://trinityhealth.com/341842025-1285715144_trinity-hospital-holding-company_standardcharges.json"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231352220_gettysburg-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/230465970_chambersburg-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231360854_waynesboro-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231370484_ephrata-community-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/230794160_good-samaritan-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231548822_philhaven-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/240795411_evangelical-community-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://content.wellspan.org/MRF/231352222_york-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/232899911_wellspan-surgery-and-rehabilitation-hospital_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://mrfs.hyvehealthcare.com/Emerus/933242438_wellspan-health-newberry-llc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://mrfs.hyvehealthcare.com/Emerus/933242438_wellspan-health-newberry-llc_standardcharges.csv"
+  },
+  {
+    "source_txt": "https_www_wellspan_org_cms_hpt_txt.txt",
+    "location_name": "",
+    "source_page_url": "",
+    "mrf_url": "https://mrfs.hyvehealthcare.com/Emerus/933242438_wellspan-health-newberry-llc_standardcharges.csv"
+  }
+]

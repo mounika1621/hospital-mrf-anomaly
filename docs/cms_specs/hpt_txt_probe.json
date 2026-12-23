@@ -1,0 +1,450 @@
+[
+  {
+    "hospital_anon_id": "Hospital A",
+    "hospital_name": "Cleveland Clinic Main Campus",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://my.clevelandclinic.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://my.clevelandclinic.org/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 23,
+    "mrf_count": 23,
+    "sample_locations": [
+      "cleveland clinic main campus",
+      "akron general",
+      "avon hospital",
+      "cleveland clinic florida weston hospital",
+      "cleveland clinic childrens hospital for rehabilitation"
+    ],
+    "sample_mrf_urls": [
+      "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/clevelandclinic",
+      "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/akron-general",
+      "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/avon",
+      "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/weston",
+      "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/childrens"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_my_clevelandclinic_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital B",
+    "hospital_name": "The Ohio State University Wexner Medical Center",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://wexnermedical.osu.edu/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://wexnermedical.osu.edu/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 2,
+    "mrf_count": 2,
+    "sample_locations": [
+      "Ohio State University Hospitals",
+      "James Cancer Hospital"
+    ],
+    "sample_mrf_urls": [
+      "https://wexnermedical.osu.edu/Files/31-1340739_OHIO-STATE-UNIVERSITY-HOSPITALS_standardcharges.csv.zip",
+      "https://wexnermedical.osu.edu/files/31-1322863_JAMES-CANCER-HOSPITAL_standardcharges.csv.zip"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_wexnermedical_osu_edu_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital C",
+    "hospital_name": "University Hospitals Cleveland Medical Center",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://www.uhhospitals.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.uhhospitals.org/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 14,
+    "mrf_count": 14,
+    "sample_locations": [
+      "University Hospitals Ahuja Medical Center",
+      "University Hospitals Beachwood Medical Center",
+      "University Hospitals Cleveland Medical Center",
+      "University Hospitals Conneaut Medical Center",
+      "University Hospitals Elyria Medical Center"
+    ],
+    "sample_mrf_urls": [
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/7890/264827222-1609189604_university-hospitals-health-system_standardcharges.csv",
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/11434/371848577-1841789427_university-hospitals-health-system_standardcharges.csv",
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/7901/341567805-1043397292_university-hospitals-health-system_standardcharges.csv",
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/7900/340714550-1902996119_university-hospitals-health-system_standardcharges.csv",
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/7903/340714612-1841299039_university-hospitals-health-system_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_uhhospitals_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital D",
+    "hospital_name": "OhioHealth Riverside Methodist Hospital",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://www.ohiohealth.com/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.ohiohealth.com/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 16,
+    "mrf_count": 16,
+    "sample_locations": [
+      "Berger Hospital",
+      "Doctors Hospital",
+      "Dublin Methodist Hospital",
+      "Grady Memorial Hospital",
+      "Grant Medical Center"
+    ],
+    "sample_mrf_urls": [
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/384105653_berger-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_doctors-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_dublin-methodist-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314379436_grady-memorial-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_grant-medical-center_standardcharges.json"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_ohiohealth_com_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital E",
+    "hospital_name": "OhioHealth Grant Medical Center",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://www.ohiohealth.com/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.ohiohealth.com/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 16,
+    "mrf_count": 16,
+    "sample_locations": [
+      "Berger Hospital",
+      "Doctors Hospital",
+      "Dublin Methodist Hospital",
+      "Grady Memorial Hospital",
+      "Grant Medical Center"
+    ],
+    "sample_mrf_urls": [
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/384105653_berger-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_doctors-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_dublin-methodist-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314379436_grady-memorial-hospital_standardcharges.json",
+      "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_grant-medical-center_standardcharges.json"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_ohiohealth_com_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital F",
+    "hospital_name": "University of Cincinnati Medical Center",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://www.uchealth.com/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.uchealth.com/cms-hpt.txt",
+    "content_type": "text/plain;charset=utf-8",
+    "location_count": 3,
+    "mrf_count": 3,
+    "sample_locations": [
+      "University of Cincinnati Medical Center, LLC",
+      "University of Cincinnati Medical Center - Psych",
+      "West Chester Hospital"
+    ],
+    "sample_mrf_urls": [
+      "https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json",
+      "https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json",
+      "https://www.uchealth.com/content/dam/uchealth/json-files/311588499_West-Chester-Hospital_StandardCharges.json"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_uchealth_com_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital G",
+    "hospital_name": "Miami Valley Hospital",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://www.premierhealth.com/cms-hpt.txt",
+    "status": "not_valid_hpt",
+    "http_status": 403,
+    "final_url": "https://www.premierhealth.com/cms-hpt.txt",
+    "content_type": "text/html",
+    "preview": ""
+  },
+  {
+    "hospital_anon_id": "Hospital H",
+    "hospital_name": "Kettering Health Main Campus",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://ketteringhealth.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://ketteringhealth.org/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 9,
+    "mrf_count": 9,
+    "sample_locations": [
+      "Kettering Health Main Campus (Kettering)",
+      "Kettering Health Miamisburg (Sycamore)",
+      "Kettering Health Behavioral Medicine Center",
+      "Kettering Health Dayton (Grandview)",
+      "Kettering Health Washington Township (Southview)"
+    ],
+    "sample_mrf_urls": [
+      "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1043233984_kettering-medical-center-_standardcharges.json",
+      "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1316966518_kettering-medical-center-_standardcharges.json",
+      "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1316966518_kettering-medical-center-_standardcharges.json",
+      "https://ketteringhealth.org/wp-content/uploads/2026/03/310564121_1053339507_dayton-osteopathic-hospital_standardcharges.json",
+      "https://ketteringhealth.org/wp-content/uploads/2026/03/310564121_1053339507_dayton-osteopathic-hospital_standardcharges.json"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_ketteringhealth_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital I",
+    "hospital_name": "Adena Regional Medical Center",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://www.adena.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.adena.org/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 4,
+    "mrf_count": 4,
+    "sample_locations": [
+      "Adena Regional Medical Center",
+      "Adena Fayette Medical Center",
+      "Adena Pike Medical Center",
+      "Adena Greenfield Medical Center"
+    ],
+    "sample_mrf_urls": [
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/10272/314379443_adena-health-system_standardcharges.csv",
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/10269/852985806_adena-fayette-medical-center_standardcharges.csv",
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/10271/311072406_pike-health-services-inc_standardcharges.csv",
+      "https://sthpiprd.blob.core.windows.net/machine-readable-files/10270/310993422_greenfield-area-medical-center_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_adena_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital J",
+    "hospital_name": "Wooster Community Hospital",
+    "state": "OH",
+    "cms_hpt_txt_candidate": "https://www.woosterhospital.org/cms-hpt.txt",
+    "status": "not_valid_hpt",
+    "http_status": 403,
+    "final_url": "https://www.woosterhospital.org/cms-hpt.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "preview": ""
+  },
+  {
+    "hospital_anon_id": "Hospital K",
+    "hospital_name": "Hospital of the University of Pennsylvania",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.pennmedicine.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.pennmedicine.org/cms-hpt.txt",
+    "content_type": "text/plain;charset=utf-8",
+    "location_count": 14,
+    "mrf_count": 14,
+    "sample_locations": [
+      "The Hospital of the University of Pennsylvania",
+      "Hospital of the University of Pennsylvania Pavilion",
+      "Hospital of the University of Pennsylvania - Cedar Avenue",
+      "Penn Medicine - Rittenhouse",
+      "Penn Presbyterian Medical Center"
+    ],
+    "sample_mrf_urls": [
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/232810852_presbyterian-medical-center-of-the-university-of-pennsylvania-health-system-d_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_pennmedicine_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital L",
+    "hospital_name": "Thomas Jefferson University Hospital",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.jeffersonhealth.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.jeffersonhealth.org/cms-hpt.txt",
+    "content_type": "text/plain;charset=utf-8",
+    "location_count": 14,
+    "mrf_count": 14,
+    "sample_locations": [
+      "Jefferson Abington Hospital",
+      "Jefferson Bucks Hospital",
+      "Jefferson Cherry Hill Hospital",
+      "Jefferson Einstein Philadelphia Hospital",
+      "Jefferson Einstein Montgomery Hospital"
+    ],
+    "sample_mrf_urls": [
+      "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231352152%20_jefferson-abington-hospital_standardcharges.csv",
+      "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/230596940_jefferson-bucks-hospital_standardcharges.csv",
+      "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/221773439_jefferson-cherry-hill-hospital_standardcharges.csv",
+      "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231396794_jefferson-einstein-philadelphia-hospital_standardcharges.csv",
+      "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/204193243_jefferson-einstein-montgomery-hospital_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_jeffersonhealth_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital M",
+    "hospital_name": "UPMC Presbyterian Shadyside",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.upmc.com/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.upmc.com/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 42,
+    "mrf_count": 42,
+    "sample_locations": [
+      "UPMC Altoona",
+      "UPMC Bedford",
+      "UPMC Carlisle",
+      "UPMC Chautauqua",
+      "UPMC Childrens"
+    ],
+    "sample_mrf_urls": [
+      "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/231352155_upmc-altoona_standardcharges.csv?",
+      "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/231396795_upmc-bedford_standardcharges.csv?",
+      "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/machine-readable-csv-not-json/820880337_upmc-carlisle_standardcharges.csv?",
+      "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/160743226_upmc-chautauqua_standardcharges.csv?",
+      "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250402510_upmc-childrens_standardcharges.csv?"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_upmc_com_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital N",
+    "hospital_name": "Allegheny General Hospital",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.ahn.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.ahn.org/cms-hpt.txt",
+    "content_type": "text/plain; charset=UTF-8",
+    "location_count": 10,
+    "mrf_count": 10,
+    "sample_locations": [
+      "ALLEGHENY GENERAL HOSPITAL",
+      "ALLEGHENY VALLEY HOSPITAL",
+      "CANONSBURG HOSPITAL",
+      "FORBES HOSPITAL",
+      "GROVE CITY HOSPITAL"
+    ],
+    "sample_mrf_urls": [
+      "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1285667493_west-penn-allegheny-health-system-inc_standardcharges.csv",
+      "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251875178_alle-kiski-medical-center_standardcharges.csv",
+      "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251737079_canonsburg-general-hospital_standardcharges.csv",
+      "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1679592380_west-penn-allegheny-health-system-inc_standardcharges.csv",
+      "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251340370_grove-city-medical-center_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_ahn_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital O",
+    "hospital_name": "Penn State Milton S. Hershey Medical Center",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.pennstatehealth.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.pennstatehealth.org/cms-hpt.txt",
+    "content_type": "text/plain",
+    "location_count": 6,
+    "mrf_count": 6,
+    "sample_locations": [
+      "Penn State Health Hampden Medical Center",
+      "Penn State Health Milton S. Hershey Medical Center",
+      "Penn State Health Holy Spirit Medical Center",
+      "Penn State Health Lancaster Medical Center",
+      "Penn State Health St. Joseph Medical Center"
+    ],
+    "sample_mrf_urls": [
+      "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/851608328_penn-state-health-hampden-medical-center_standardcharges.csv",
+      "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/251854772_the-milton-s.-hershey-medical-center_standardcharges.csv",
+      "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/231512747_penn-state-health-holy-spirit-medical-center_standardcharges.csv",
+      "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/851620990_penn-state-health-lancaster-medical-center_standardcharges.csv",
+      "https://www.pennstatehealth.org/sites/default/files/Finance/Apr-2026/231352211_st.-joseph-regional-health-network-dba-st.-joseph-medical-center_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_pennstatehealth_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital P",
+    "hospital_name": "Geisinger Medical Center",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.geisinger.org/cms-hpt.txt",
+    "status": "not_valid_hpt",
+    "http_status": 200,
+    "final_url": "https://d1k9mvmg2wtslx.cloudfront.net/geisinger/maintenance.htm?_event_transid=0b168b60f056d35cb2827b449896d7c6c0326bad2b14ce948900b5b7937ded93",
+    "content_type": "text/html",
+    "preview": "<!DOCTYPE html> <!-- saved from url=(0048)https://author.geisinger.org/zzztest/maintenance --> <html>   <head>     <title>Page Unavailable</title> \t\t<meta http-equiv=\"Content-Type\" content=\"text/html;"
+  },
+  {
+    "hospital_anon_id": "Hospital Q",
+    "hospital_name": "Lehigh Valley Hospital",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.lvhn.org/cms-hpt.txt",
+    "status": "not_valid_hpt",
+    "http_status": 403,
+    "final_url": "https://www.lvhn.org/cms-hpt.txt",
+    "content_type": "text/html; charset=utf-8",
+    "preview": ""
+  },
+  {
+    "hospital_anon_id": "Hospital R",
+    "hospital_name": "Penn Medicine Lancaster General Hospital",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.pennmedicine.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.pennmedicine.org/cms-hpt.txt",
+    "content_type": "text/plain;charset=utf-8",
+    "location_count": 14,
+    "mrf_count": 14,
+    "sample_locations": [
+      "The Hospital of the University of Pennsylvania",
+      "Hospital of the University of Pennsylvania Pavilion",
+      "Hospital of the University of Pennsylvania - Cedar Avenue",
+      "Penn Medicine - Rittenhouse",
+      "Penn Presbyterian Medical Center"
+    ],
+    "sample_mrf_urls": [
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352685_the-trustees-of-the-university-of-pennsylvania-dba-the-hospital-of-the-univer_standardcharges.csv",
+      "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/232810852_presbyterian-medical-center-of-the-university-of-pennsylvania-health-system-d_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_pennmedicine_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital S",
+    "hospital_name": "WellSpan York Hospital",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.wellspan.org/cms-hpt.txt",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://www.wellspan.org/cms-hpt.txt",
+    "content_type": "text/plain; charset=utf-8",
+    "location_count": 12,
+    "mrf_count": 12,
+    "sample_locations": [
+      "WellSpan Gettysburg Hospital",
+      "WellSpan Chambersburg Hospital",
+      "WellSpan Waynesboro Hospital",
+      "WellSpan Ephrata Community Hospital",
+      "WellSpan Good Samaritan Hospital"
+    ],
+    "sample_mrf_urls": [
+      "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231352220_gettysburg-hospital_standardcharges.csv",
+      "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/230465970_chambersburg-hospital_standardcharges.csv",
+      "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231360854_waynesboro-hospital_standardcharges.csv",
+      "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/231370484_ephrata-community-hospital_standardcharges.csv",
+      "https://edge.sitecorecloud.io/269a6006063e-wellspanxmcef9f-production4406-c241/media/Project/Wellspan-Site-Tenant/wellspan-site/data/media/files/Patient-Resources/Cost/230794160_good-samaritan-hospital_standardcharges.csv"
+    ],
+    "saved_to": "C:\\Users\\Madhumitha\\.gemini\\antigravity\\scratch\\hospital-mrf-anomaly\\docs\\cms_specs\\hpt_txt\\https_www_wellspan_org_cms_hpt_txt.txt"
+  },
+  {
+    "hospital_anon_id": "Hospital T",
+    "hospital_name": "Mount Nittany Medical Center",
+    "state": "PA",
+    "cms_hpt_txt_candidate": "https://www.mountnittany.org/cms-hpt.txt",
+    "status": "not_valid_hpt",
+    "http_status": 404,
+    "final_url": "https://mountnittany.org/cms-hpt.txt",
+    "content_type": "text/html; charset=utf-8",
+    "preview": ""
+  }
+]

@@ -1,0 +1,17 @@
+location-name: University of Cincinnati Medical Center, LLC
+source-page-url: https://www.uchealth.com/financial/price-transparency/#
+mrf-url: https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json
+contact-name: Adam Niemann
+contact-email: pfs@uchealth.com
+
+location-name: University of Cincinnati Medical Center - Psych
+source-page-url: https://www.uchealth.com/financial/price-transparency/#
+mrf-url: https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json
+contact-name: Adam Niemann
+contact-email: pfs@uchealth.com
+
+location-name: West Chester Hospital
+source-page-url: https://www.uchealth.com/financial/price-transparency/#
+mrf-url: https://www.uchealth.com/content/dam/uchealth/json-files/311588499_West-Chester-Hospital_StandardCharges.json
+contact-name: Adam Niemann
+contact-email: pfs@uchealth.com

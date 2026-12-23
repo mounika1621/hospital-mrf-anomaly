@@ -1,0 +1,11 @@
+location-name: Ohio State University Hospitals
+source-page-url: https://wexnermedical.osu.edu/patient-and-visitor-guide/patient-pricing-lists
+mrf-url: https://wexnermedical.osu.edu/Files/31-1340739_OHIO-STATE-UNIVERSITY-HOSPITALS_standardcharges.csv.zip
+contact-name: Stacey Roth
+contact-email: compliance@osumc.edu
+ 
+location-name: James Cancer Hospital
+source-page-url: https://wexnermedical.osu.edu/patient-and-visitor-guide/patient-pricing-lists
+mrf-url: https://wexnermedical.osu.edu/files/31-1322863_JAMES-CANCER-HOSPITAL_standardcharges.csv.zip
+contact-name: Stacey Roth
+contact-email: compliance@osumc.edu

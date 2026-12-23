@@ -1,0 +1,87 @@
+[
+  {
+    "source_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-5.zip",
+    "final_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-5.zip",
+    "file": "fy2026_table_5.zip",
+    "size_bytes": 83328,
+    "sha256": "14dba6b8f06ab8191302280b80231c38c27baf35cff455d4e8888d1cd37ee81a",
+    "download_date": "2026-12-23",
+    "extracted_files": [
+      "CMS-1833-F Table 5.txt",
+      "CMS-1833-F Table 5.xlsx"
+    ],
+    "status": "ok"
+  },
+  {
+    "source_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-1a-1e.zip",
+    "final_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-1a-1e.zip",
+    "file": "fy2026_table_1a_1e.zip",
+    "size_bytes": 15431,
+    "sha256": "3ef3177ea313e5050c3679e860fdaad8b7d2ea38a346ff67b862296845a1d4b4",
+    "download_date": "2026-12-23",
+    "extracted_files": [
+      "CMS-1833-F Tables 1A - 1E.txt",
+      "CMS-1833-F Tables 1A - 1E.xlsx"
+    ],
+    "status": "ok"
+  },
+  {
+    "source_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-impact-file.zip",
+    "final_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-impact-file.zip",
+    "file": "fy2026_impact_file.zip",
+    "size_bytes": 1626305,
+    "sha256": "c19ae04778a7018fcb626692bb6fc9e5ddb29b6f73c2256727f7299fd9df9150",
+    "download_date": "2026-12-23",
+    "extracted_files": [
+      "FY 2026 IPPS Final Rule Impact File.xlsx",
+      "FY 2026 IPPS Final Rule Impact File.txt",
+      "FY 2026 IPPS Final Rule Impact File - Variable Descriptions.txt"
+    ],
+    "status": "ok"
+  },
+  {
+    "source_url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-5.zip",
+    "final_url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-5.zip",
+    "file": "fy2025_table_5.zip",
+    "size_bytes": 146382,
+    "sha256": "d5e0a0bd231412e1828ee3d1629cc1da2c0731b93fad1585a1aaa3ade9f798ed",
+    "download_date": "2026-12-23",
+    "extracted_files": [
+      "FY2025 IPPS Correction Notice Table 5.txt",
+      "FY2025 IPPS Final Rule and Correction Notice Table 5.xlsx",
+      "FY2025 IPPS Final Rule Table 5.txt"
+    ],
+    "status": "ok"
+  },
+  {
+    "source_url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-1a-1e.zip",
+    "final_url": "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-1a-1e.zip",
+    "file": "fy2025_table_1a_1e.zip",
+    "size_bytes": 21920,
+    "sha256": "c9e0912959b81f32aedb3c3db33856a8fbfe1a206f75913a9de770168ed34cce",
+    "download_date": "2026-12-23",
+    "extracted_files": [
+      "CMS-1808-CN Tables 1A - 1E (CN).txt",
+      "CMS-1808-F Tables 1A - 1E (FR).txt",
+      "CMS-1808-FR, CN and IFC Tables 1A - 1E.xlsx",
+      "CMS-1808-IFC Tables 1A - 1E.txt"
+    ],
+    "status": "ok"
+  },
+  {
+    "source_url": "https://www.cms.gov/files/zip/fy-2025-ipps-fr-impact-file.zip",
+    "final_url": "https://www.cms.gov/files/zip/fy-2025-ipps-fr-impact-file.zip",
+    "file": "fy2025_impact_file.zip",
+    "size_bytes": 4782899,
+    "sha256": "1b650a7f96eef45938e3adff3d6fcea7fb0f1d1805807ae04266e8ee47270694",
+    "download_date": "2026-12-23",
+    "extracted_files": [
+      "FY 2025 IPPS FR, CN, and IFC Impact File - Variable Descriptions.txt",
+      "FY 2025 IPPS FR, CN, and IFC Impact File.xlsx",
+      "FY 2025 IPPS Impact File - Correction Notice.txt",
+      "FY 2025 IPPS Impact File - Final Rule.txt",
+      "FY 2025 IPPS Impact File - Interim Final Action with Comment.txt"
+    ],
+    "status": "ok"
+  }
+]

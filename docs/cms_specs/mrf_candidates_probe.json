@@ -1,0 +1,110 @@
+[
+  {
+    "location_name": "Kettering Health Main Campus (Kettering)",
+    "mrf_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1043233984_kettering-medical-center-_standardcharges.json",
+    "head_status": 200,
+    "final_url": "https://ketteringhealth.org/wp-content/uploads/2026/03/310621866_1043233984_kettering-medical-center-_standardcharges.json",
+    "content_length": 62887300,
+    "content_type": "application/octet-stream",
+    "content_disposition": "attachment",
+    "peek_status": 206,
+    "peek_head": "{\"hospital_name\":\"Kettering Medical Center \",\"last_updated_on\":\"2026-04-01\",\"version\":\"3.0.0\",\"location_name\":[\"Kettering Health Main Campus\",\"Kettering Health Middletown Emergency Department\"],\"hospital_address\":[\"3535 Southern Boulevard, Kettering, OH 45429\",\"6147 State Route 122 STE 100, Middletown, OH 45005\"],\"license_information\":{\"license_number\":\"1017\",\"state\":\"OH\"},\"type_2_npi\":[\"1043233984\"],\"attestation\":{\"attestation\":\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, a",
+    "detected_kind": "json"
+  },
+  {
+    "location_name": "Ohio State University Hospitals",
+    "mrf_url": "https://wexnermedical.osu.edu/Files/31-1340739_OHIO-STATE-UNIVERSITY-HOSPITALS_standardcharges.csv.zip",
+    "head_status": 200,
+    "final_url": "https://wexnermedical.osu.edu/files/31-1340739_ohio-state-university-hospitals_standardcharges.csv.zip",
+    "content_length": 22031538,
+    "content_type": "application/x-zip-compressed",
+    "content_disposition": "",
+    "peek_status": 206,
+    "peek_head": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000\ufffdb\ufffd\\i\ufffd\u0019=\ufffd+P\u0001\ufffd\ufffd\ufffd\u001d>\u0000\u0000\u000031-1340739_OHIO-STATE-UNIVERSITY-HOSPITALS_standardcharges.csv\ufffd[\ufffd\ufffd6\ufffd\ufffd\ufffd\ufffd#\ufffd\u007f\u0218\ufffdsb\ufffd\ufffd\ufffd\u001dx\ufffd.\ufffd\u01ca\ufffd[\n[\ufffd\ufffd\u044b\ufffdZ\ufffdn+F\u0017\u001f]z\ufffd>\ufffd\u001f\u007f\ufffdJ2\ufffdYI\u0012k\ufffd\u0004\ufffd\u0000\ufffd\ufffdp[\ufffdRY\ufffd\ufffdpYw\ufffd\u06ef\u001f>\ufffd\ufffd\ufffd\ufffd\ufffd\u06df\ufffd\u07fd\ufffd\ufffd\ufffd'\ufffd\ufffd\ufffd\ufffd\ufffd\u77ff\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_~\ufffd\ufffd\ufffd\ufffd\ufffd?\ufffd?~z\ufffd\ufffd\u001f^\ufffd}\ufffd\ufffd\u001c>{\ufffd\ufffdw\ufffd\ufffd\ufffd\ufffd\ufffd\u04e7\ufffd#o^\u07ff\ufffdt\ufffd\ufffd\ufffd/\ufffd\ufffdv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdw\ufffdw?\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u007f{\ufffd\ufffd\ufffd\u0147\ufffd\ufffd_\ufffd\u000f\u007f\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd7\ufffd?\u001d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u007f\ufffd\u001f\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd?\ufffdz\ufffd\ufffd0\ufffd\ufffd\u00efw\ufffd\u000eo\u07bf~\ufffd\ufffd\ufffd_\u000ewo\ufffd\u001e\ufffd~\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd?|\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\u000e\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffda\ufffd\ufffd\u05c7\ufffd\u05ef?|\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\u05c7\u001f\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdaHu\ufffd\ufffd\u04cf\u0007f\ufffdF\ufffdO\u001e\ufffd\ufffd}l\ufffdM\ufffd\ufffd_\u007f\ufffd~\ufffd\u001f\ufffd\ufffd_\ufffdt\ufffd\ufffd\u58df\ufffd\ufffd\ufffd_\u007fx\ufffd\ufffd\ufffd\ufffd\u03de\ufffd\ufffd\u000b\ufffd\ufffd\ufffd\ufffdb7\ufffd\ufffd\ufffd\u007f\u007f\ufffd\ufffd\ufffd9\ufffdXf\ufffd\ufffd\ufffd_\ufffd\u001f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd?>|~\u04c9\ufffd'\ufffd>~\ufffd\ufffd\ufffd\u06f7w\u001f\ufffd ~\ufffd\ufffd|x}\ufffd\ufffdO\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffdO\ufffd\ufffd\ufffd#\ufffd\ufffdw\u001f\ufffd\ufffd\ufffd\ufffd\u001c\ufffd\ufffd\ufffd#\u0ac7\ufffd{\ufffd\ufffds\ufffd+\u0007\ufffdww\ufffd\u007f}\ufffd\ufffd\ufffd\u000f\u001f\ufffd\ufffd~y\ufffdDGy\ufffd?\ufffd\ufffd\ufffdN\ufffd\u000f\ufffd\u0649\ufffd\ufffd\u007fv\ufffd\ufffd\ufffd\ufffdo\ufffd\ufffd\ufffd>\u007f\ufffd\ufffd\ufffd\ufffd\ufffd\u075f\ufffd\u0006\ufffd\ufffd\ufffd\ufffd\ufffd1yy",
+    "detected_kind": "zip"
+  },
+  {
+    "location_name": "ALLEGHENY GENERAL HOSPITAL",
+    "mrf_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1285667493_west-penn-allegheny-health-system-inc_standardcharges.csv",
+    "head_status": 200,
+    "final_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/250969492-1285667493_west-penn-allegheny-health-system-inc_standardcharges.csv",
+    "content_length": 361230255,
+    "content_type": "text/csv",
+    "content_disposition": "",
+    "peek_status": 206,
+    "peek_head": "hospital_name,last_updated_on,version,location_name,hospital_address,license_number|PA,type_2_npi,\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date in the file. This hospital has included all payer-specific negotiated charges in dollars that can be expressed as a dollar amount. For payer-specific negotiated charges that cannot be expressed as a dollar amount in the machine-readable file or not knowable in ",
+    "detected_kind": "csv"
+  },
+  {
+    "location_name": "Jefferson Abington Hospital",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231352152%20_jefferson-abington-hospital_standardcharges.csv",
+    "head_status": 200,
+    "final_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231352152%20_jefferson-abington-hospital_standardcharges.csv",
+    "content_length": 642450342,
+    "content_type": "application/vnd.ms-excel",
+    "content_disposition": "",
+    "peek_status": 206,
+    "peek_head": "\"hospital_name\",\"last_updated_on\",\"version\",\"location_name\",\"hospital_address\",\"type_2_npi\",\"license_number|PA\",\"attester_name\",\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date in the file. This hospital has included all payer-specific negotiated charges in dollars that can be expressed as a dollar amount. For payer-specific negotiated charges that cannot be expressed as a dollar amount in the machine-rea",
+    "detected_kind": "csv"
+  },
+  {
+    "location_name": "Thomas Jefferson University Hospital",
+    "mrf_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/232829095_thomas-jefferson-university-hospital_standardcharges.csv",
+    "head_status": 200,
+    "final_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/232829095_thomas-jefferson-university-hospital_standardcharges.csv",
+    "content_length": 279395881,
+    "content_type": "application/vnd.ms-excel",
+    "content_disposition": "",
+    "peek_status": 206,
+    "peek_head": "hospital_name,last_updated_on,version,location_name,hospital_address,type_2_npi,license_number|PA,attester_name,\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date in the file. This hospital has included all payer-specific negotiated charges in dollars that can be expressed as a dollar amount. For payer-specific negotiated charges that cannot be expressed as a dollar amount in the machine-readable file or no",
+    "detected_kind": "csv"
+  },
+  {
+    "location_name": "Berger Hospital",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/384105653_berger-hospital_standardcharges.json",
+    "head_status": 200,
+    "final_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/384105653_berger-hospital_standardcharges.json",
+    "content_length": null,
+    "content_type": "application/json",
+    "content_disposition": "",
+    "peek_status": 206,
+    "peek_head": "{\"hospital_name\":\"Berger Hospital\",\"last_updated_on\":\"2026-04-01\",\"version\":\"3.0.0\",\"location_name\":[\"Berger Hospital\"],\"hospital_address\":[\"600 North Pickaway Street, Circleville, OH 43113\"],\"license_information\":{\"license_number\":\"1254LH\",\"state\":\"OH\"},\"type_2_npi\":[\"1326020447\"],\"attestation\":{\"attestation\":\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date in the file. This hospital has included all pay",
+    "detected_kind": "json"
+  },
+  {
+    "location_name": "Grant Medical Center",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_grant-medical-center_standardcharges.json",
+    "head_status": 200,
+    "final_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_grant-medical-center_standardcharges.json",
+    "content_length": null,
+    "content_type": "application/json",
+    "content_disposition": "",
+    "peek_status": 206,
+    "peek_head": "{\"hospital_name\":\"Grant Medical Center\",\"last_updated_on\":\"2026-04-01\",\"version\":\"3.0.0\",\"location_name\":[\"Grant Medical Center\"],\"hospital_address\":[\"111 South Grant Avenue, Columbus, OH 43215\"],\"license_information\":{\"license_number\":\"1173LH\",\"state\":\"OH\"},\"type_2_npi\":[\"1255377149\"],\"attestation\":{\"attestation\":\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date in the file. This hospital has included all",
+    "detected_kind": "json"
+  },
+  {
+    "location_name": "Riverside Methodist Hospital",
+    "mrf_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_riverside-methodist-hospital_standardcharges.json",
+    "head_status": 200,
+    "final_url": "https://www.ohiohealth.com/siteassets/patients-and-visitors/preparing-for-your-visit/out-of-pocket-estimates/314394942_riverside-methodist-hospital_standardcharges.json",
+    "content_length": null,
+    "content_type": "application/json",
+    "content_disposition": "",
+    "peek_status": 206,
+    "peek_head": "{\"hospital_name\":\"Riverside Methodist Hospital\",\"last_updated_on\":\"2026-04-01\",\"version\":\"3.0.0\",\"location_name\":[\"Riverside Methodist Hospital\"],\"hospital_address\":[\"3535 Olentangy River Rd, Columbus, OH 43214\"],\"license_information\":{\"license_number\":\"1005LH\",\"state\":\"OH\"},\"type_2_npi\":[\"1467484972\",\"1225060312\"],\"attestation\":{\"attestation\":\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with the requirements of 45 CFR 180.50, and the information encoded is true, accurate, and complete as of the date in the file. ",
+    "detected_kind": "json"
+  },
+  {
+    "location_name": "University of Cincinnati Medical Center, LLC",
+    "mrf_url": "https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json",
+    "head_status": 200,
+    "final_url": "https://www.uchealth.com/content/dam/uchealth/json-files/311479038_University-of-Cincinnati-Medical-Center_StandardCharges.json",
+    "content_length": null,
+    "content_type": "application/json",
+    "content_disposition": "attachment",
+    "peek_status": 200,
+    "peek_head": "{\"hospital_name\":\"University of Cincinnati Medical Center, LLC\",\"last_updated_on\":\"2026-07-01\",\"version\":\"3.0.0\",\"location_name\":[\"University of Cincinnati Medical Center, LLC\",\"University of Cincinnati Medical Center - Psych\"],\"hospital_address\":[\"3188 Bellevue Avenue, Cincinnati, OH 45219\",\"3200 Burnet Ave, Cincinnati, OH 45229\"],\"license_information\":{\"license_number\":\"1189LH\",\"state\":\"OH\"},\"type_2_npi\":[\"1033154026\",\"1730121104\"],\"attestation\":{\"attestation\":\"To the best of its knowledge and belief, this hospital has included all applicable standard charge information in accordance with th",
+    "detected_kind": "json"
+  }
+]

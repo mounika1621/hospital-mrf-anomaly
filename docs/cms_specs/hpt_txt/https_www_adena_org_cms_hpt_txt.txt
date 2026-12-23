@@ -1,0 +1,23 @@
+location-name: Adena Regional Medical Center
+source-page-url: https://search.hospitalpriceindex.com/machineReadable/AdenaRegionalMedicalCenter/10272
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10272/314379443_adena-health-system_standardcharges.csv
+contact-name: Megan Krause
+contact-email: Megan.Krause@ensemblehp.com
+
+location-name: Adena Fayette Medical Center
+source-page-url: https://search.hospitalpriceindex.com/machineReadable/AdenaFayetteMedicalCenter/10269
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10269/852985806_adena-fayette-medical-center_standardcharges.csv
+contact-name: Megan Krause
+contact-email: Megan.Krause@ensemblehp.com
+
+location-name: Adena Pike Medical Center
+source-page-url: https://search.hospitalpriceindex.com/machineReadable/AdenaPikeMedicalCenter/10271
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10271/311072406_pike-health-services-inc_standardcharges.csv
+contact-name: Megan Krause
+contact-email: Megan.Krause@ensemblehp.com
+
+location-name: Adena Greenfield Medical Center
+source-page-url: https://search.hospitalpriceindex.com/machineReadable/AdenaGreenfieldMedicalCenter/10270
+mrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/10270/310993422_greenfield-area-medical-center_standardcharges.csv
+contact-name: Megan Krause
+contact-email: Megan.Krause@ensemblehp.com
