@@ -1,0 +1,5 @@
+scenario,robust_z_threshold,medicare_ratio_high,medicare_ratio_low,total_flags,high_flags,medium_flags,low_flags,severity_inversions
+Stricter,3.5,4.5,0.55,1474,194,1160,120,56
+Baseline,2.5,3.5,0.7,2303,396,1689,218,56
+Relaxed,2.0,2.75,0.8,2859,1192,1260,407,56
+Very Relaxed,1.75,2.25,0.85,3168,1762,951,455,56
