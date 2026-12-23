@@ -1,0 +1,23 @@
+# Transparent priority scoring weights (sum = 100)
+# NOTE: Priority score is an investigation triage score (0-100), NOT a probability of fraud.
+# High severity requires >= 2 INDEPENDENT signals (Isolation Forest alone is supporting evidence only).
+
+thresholds:
+  robust_z_abs: 2.5
+  iqr_multiplier: 1.5
+  medicare_ratio_high: 3.5
+  medicare_ratio_low: 0.70
+  payer_spread_high: 3.0
+  isolation_forest_contamination: 0.10
+  isolation_forest_seed: 42
+  min_independent_signals_for_high: 2
+  high_score_cutoff: 60
+  medium_score_cutoff: 30
+
+weights:
+  robust_z_log: 25
+  iqr_fence: 20
+  medicare_ratio: 20
+  severity_inversion: 20
+  payer_spread: 10
+  isolation_forest: 5
